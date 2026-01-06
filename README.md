@@ -1,5 +1,6 @@
 <p>
-  <a href="https://www.codewars.com/users/SmershRoot"><img src="https://www.codewars.com/users/SmershRoot/badges/small"></a>
+  <a href="https://www.codewars.com/users/SmershRoot"><img src="https://www.codewars.com/users/SmershRoot/badges/large"></a>
+  <img src="https://camo.githubusercontent.com/43e4e4c43e239953f9ddbfb78a7a377dc79bb8eae0cc7195eb1163d9ccad5a10/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4b617461732d3133312d737563636573732e7376673f7374796c653d666c61742d73717561726526636f6c6f723d626c756576696f6c6574266c6f676f3d636f646577617273266c6f676f436f6c6f723d7768697465" data-canonical-src="https://img.shields.io/badge/Katas-131-success.svg?style=flat-square&amp;color=blueviolet&amp;logo=codewars&amp;logoColor=white" style="height: 40px;">
 </p>
 
 <!--
