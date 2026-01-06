@@ -1,4 +1,6 @@
-## Hi there 👋
+<p>
+  <a href="https://www.codewars.com/users/SmershRoot"><img src="https://www.codewars.com/users/SmershRoot/badges/small"></a>
+</p>
 
 <!--
 **SmershRoot/SmershRoot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
